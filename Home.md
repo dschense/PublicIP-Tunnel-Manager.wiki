@@ -174,7 +174,7 @@ Die Public IP für pfsense wird als VIP/IP-Alias auf dem WireGuard Interface ang
 
 Hier zeigt sich ein großer Vorteil gegenüber GRE und IPsec. Das WireGuard wird als normales Ethernet Interface behandelt und kann deshalb auch genauso konfiguriert werden. Floating rules sind hierbei dann nicht nötig.  
 
-# Firewall
+## Firewall
 
 Auf dem DMZ Interface muss nun folgende Regel mit der Tunnelgegenstelle als Gateway angelegt werden.  
 Außerdem noch Regeln zum Blockieren von Traffic zu weiteren Interfaces bei euch zuhause.
